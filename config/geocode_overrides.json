@@ -1,0 +1,46 @@
+{
+  "description": "FICTIONAL SAMPLE DATA. Every name, address, coordinate and identifier in this file is invented for the public repository. Reviewed coordinates/addresses keyed by canonical account key (ACT contact GUID, shipping:<NAME> or supplemental:<NAME>).",
+  "overrides": {
+    "00000000-0000-4000-8000-000000000010": {
+      "latitude": 33.58,
+      "longitude": -112.24,
+      "address": "200 W Sample Rd"
+    },
+    "00000000-0000-4000-8000-000000000101": {
+      "latitude": 33.42,
+      "longitude": -111.83,
+      "replace_coordinates": true,
+      "source_note": "Sample: source pin was a shared fallback; corrected after review."
+    },
+    "shipping:PRAIRIE LEAF (WY)": {
+      "latitude": 41.14,
+      "longitude": -104.82
+    },
+    "supplemental:GULFSIDE DEPOT WHOLESALE LP": {
+      "latitude": 29.8,
+      "longitude": -95.4,
+      "address": "1 Sample Depot Rd",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77002",
+      "act_address": "1 Sample Depot Rd",
+      "act_city": "Houston",
+      "act_state": "TX",
+      "act_zip": "77002",
+      "source_act_contact_id": "00000000-0000-4000-8000-000000000014"
+    },
+    "supplemental:OAK HAVEN CIGAR & CASK": {
+      "latitude": 34.0,
+      "longitude": -81.03,
+      "address": "410 Sample St",
+      "city": "Columbia",
+      "state": "SC",
+      "zip": "29201",
+      "act_address": "410 Sample St",
+      "act_city": "Columbia",
+      "act_state": "SC",
+      "act_zip": "29201",
+      "source_act_contact_id": "00000000-0000-4000-8000-000000000015"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "note": "FICTIONAL SAMPLE DATA. Every name, address, coordinate and identifier in this file is invented for the public repository. Human corrections to ACT Sunday territory markers; these always win over the raw ACT title.",
+  "overrides": [
+    {
+      "week_of": "2026-04-05",
+      "primary_territory": "Pennsylvania",
+      "reason": "Sample: raw ACT marker said AZ; operator confirmed an out-of-territory event week."
+    },
+    {
+      "week_of": "2026-05-24",
+      "primary_territory": "New Mexico",
+      "reason": "Sample: confirmed full Albuquerque week."
+    },
+    {
+      "week_of": "2026-07-12",
+      "primary_territory": "New Orleans",
+      "reason": "Sample: trade-show week."
+    }
+  ]
+}

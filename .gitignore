@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Private operational data and caches (never commit customer or CRM data)
+data/*
+!data/act_groups/
+data/act_groups/*
+!data/act_groups/.gitkeep
+!data/osrm/
+data/osrm/*
+!data/osrm/.gitkeep
+config/private_identities.json
+config/*.bak*
+config/*backup*
+reports/
+*.xlsx
+*.csv
+*_act_raw.json
+
+# Logs and editor/OS noise
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

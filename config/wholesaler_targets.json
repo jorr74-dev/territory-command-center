@@ -1,0 +1,193 @@
+{
+  "description": "FICTIONAL SAMPLE DATA. Every name, address, coordinate and identifier in this file is invented for the public repository. Operator-named wholesale houses for the WHOLESALE hunt layer.",
+  "targets": [
+    {
+      "name": "Harbor & Vale",
+      "city": "Camarillo",
+      "state": "CA",
+      "address": "5400 Harbour Court",
+      "latitude": 34.2164,
+      "longitude": -119.0376,
+      "territories": [
+        "L.A."
+      ],
+      "buyers": [
+        "Jordan"
+      ],
+      "act_contact_id": "",
+      "reason": "Named SoCal wholesale house",
+      "source": "operator"
+    },
+    {
+      "name": "Marlin-Trent",
+      "city": "Glendale",
+      "state": "CA",
+      "address": "1600 Example Blvd",
+      "latitude": 34.16,
+      "longitude": -118.27,
+      "territories": [
+        "L.A."
+      ],
+      "buyers": [],
+      "act_contact_id": "00000000-0000-4000-8000-000000000019",
+      "reason": "Named SoCal wholesale house",
+      "source": "operator"
+    },
+    {
+      "name": "Pacific Crest International (CA)",
+      "city": "San Jose",
+      "state": "CA",
+      "address": "1400 Sample Circle, Suite #104",
+      "latitude": 37.37,
+      "longitude": -121.92,
+      "territories": [
+        "Northern California"
+      ],
+      "buyers": [
+        "Quinn Brooks"
+      ],
+      "act_contact_id": "",
+      "reason": "Named NorCal wholesale house",
+      "source": "operator"
+    },
+    {
+      "name": "High Desert Distributors",
+      "city": "Albuquerque",
+      "state": "NM",
+      "address": "8700 Sample Park Dr NE, Suite F",
+      "latitude": 35.08,
+      "longitude": -106.65,
+      "territories": [
+        "New Mexico"
+      ],
+      "buyers": [
+        "Robin"
+      ],
+      "act_contact_id": "",
+      "reason": "Named New Mexico distributor",
+      "source": "operator"
+    },
+    {
+      "name": "Front Range Wholesale Cigars",
+      "city": "Englewood",
+      "state": "CO",
+      "address": "6300 S Sample Cir",
+      "latitude": 39.65,
+      "longitude": -104.99,
+      "territories": [
+        "Colorado"
+      ],
+      "buyers": [
+        "Casey Holt"
+      ],
+      "act_contact_id": "",
+      "reason": "Named Colorado wholesale house",
+      "source": "operator"
+    },
+    {
+      "name": "Mirage Mesa Wholesale",
+      "city": "Las Vegas",
+      "state": "NV",
+      "address": "6000 Sample St #4",
+      "latitude": 36.17,
+      "longitude": -115.14,
+      "territories": [
+        "Las Vegas"
+      ],
+      "buyers": [],
+      "act_contact_id": "",
+      "reason": "Named Las Vegas wholesale house",
+      "source": "operator"
+    },
+    {
+      "name": "Dune Wholesale West",
+      "city": "Phoenix",
+      "state": "AZ",
+      "address": "3300 N. Sample Ave.",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "territories": [
+        "Phoenix"
+      ],
+      "buyers": [],
+      "act_contact_id": "",
+      "reason": "Named Phoenix wholesale house",
+      "source": "operator"
+    },
+    {
+      "name": "The Leaf Hub",
+      "city": "Anaheim",
+      "state": "CA",
+      "address": "70 Sample Way",
+      "latitude": 33.84,
+      "longitude": -117.91,
+      "territories": [
+        "L.A."
+      ],
+      "buyers": [],
+      "act_contact_id": "",
+      "reason": "Named SoCal wholesale house",
+      "source": "operator"
+    },
+    {
+      "name": "LeafBros USA",
+      "city": "San Diego",
+      "state": "CA",
+      "address": "80 Example Blvd",
+      "latitude": 32.83,
+      "longitude": -117.14,
+      "territories": [
+        "San Diego"
+      ],
+      "buyers": [],
+      "act_contact_id": "",
+      "reason": "Named San Diego wholesale house",
+      "source": "operator"
+    },
+    {
+      "name": "Keystone Tobacco Wholesale Division",
+      "city": "Denver",
+      "state": "CO",
+      "address": "90 Demo St",
+      "latitude": 39.74,
+      "longitude": -104.99,
+      "territories": [
+        "Colorado"
+      ],
+      "buyers": [],
+      "act_contact_id": "",
+      "reason": "Named Colorado wholesale house",
+      "source": "operator"
+    },
+    {
+      "name": "Brisa Cigars",
+      "city": "Tucson",
+      "state": "AZ",
+      "address": "15 Sample Rd",
+      "latitude": 32.22,
+      "longitude": -110.97,
+      "territories": [
+        "Tucson"
+      ],
+      "buyers": [],
+      "act_contact_id": "",
+      "reason": "Named Tucson wholesale house",
+      "source": "operator"
+    },
+    {
+      "name": "Global Leaf Group",
+      "city": "Sacramento",
+      "state": "CA",
+      "address": "25 Example Ave",
+      "latitude": 38.58,
+      "longitude": -121.49,
+      "territories": [
+        "Northern California"
+      ],
+      "buyers": [],
+      "act_contact_id": "",
+      "reason": "Named NorCal wholesale house",
+      "source": "operator"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "description": "FICTIONAL SAMPLE DATA. Every name, address, coordinate and identifier in this file is invented for the public repository. Operator-confirmed stores that must never publish on the COMP layer.",
+  "exclusions": [
+    {
+      "name": "Halfmoon Tobacco Shop II",
+      "city": "Tucson",
+      "address": "7000 E. Example Rd.",
+      "latitude": 32.2621621,
+      "longitude": -110.8520438,
+      "reason": "Operator-confirmed closed",
+      "confirmed_on": "2026-01-15"
+    },
+    {
+      "name": "Monty's Cigars",
+      "city": "Tucson",
+      "address": "4400 N. Sample Ave.",
+      "latitude": 32.2975724,
+      "longitude": -110.9515705,
+      "reason": "Operator-confirmed closed / out of business",
+      "confirmed_on": "2026-01-15"
+    },
+    {
+      "name": "Lakeshore Cigars",
+      "city": "Lake Havasu City",
+      "address": "10 Sample Blvd",
+      "latitude": 34.48,
+      "longitude": -114.32,
+      "reason": "Operator-confirmed closed",
+      "confirmed_on": "2026-02-01"
+    },
+    {
+      "name": "Envoy Fine Cigars",
+      "city": "Scottsdale",
+      "address": "20 Example Way",
+      "latitude": 33.5,
+      "longitude": -111.92,
+      "reason": "Operator review: not a fit",
+      "confirmed_on": "2026-02-01"
+    },
+    {
+      "name": "Fox Ear Smoke Shop",
+      "city": "Flagstaff",
+      "address": "30 Demo St",
+      "latitude": 35.2,
+      "longitude": -111.65,
+      "reason": "Operator review: not a premium-cigar retailer",
+      "confirmed_on": "2026-02-01"
+    },
+    {
+      "name": "Lowland's Cigars - AZ",
+      "city": "Phoenix",
+      "address": "40 Sample Ave",
+      "latitude": 33.51,
+      "longitude": -112.03,
+      "reason": "Operator-confirmed moved",
+      "confirmed_on": "2026-02-10"
+    },
+    {
+      "name": "Elk Tobacconists & Gifts",
+      "city": "Prescott",
+      "address": "50 Example St",
+      "latitude": 34.54,
+      "longitude": -112.47,
+      "reason": "Operator-confirmed closed",
+      "confirmed_on": "2026-02-10"
+    }
+  ]
+}

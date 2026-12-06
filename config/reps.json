@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "note": "FICTIONAL SAMPLE DATA. Every name, address, coordinate and identifier in this file is invented for the public repository. Rep -> territory assignments, metro definitions and do-not-route exclusions for Rep Mode. Replace with real values in a private deployment.",
+  "reps": [
+    {
+      "name": "Alex Rivera",
+      "aliases": [
+        "alex",
+        "rivera"
+      ],
+      "email": "alex.rivera@example.com",
+      "act_user_id": "00000000-0000-4000-8000-000000000017",
+      "territory": "south-central"
+    },
+    {
+      "name": "Morgan Lee",
+      "aliases": [
+        "morgan",
+        "mo",
+        "lee"
+      ],
+      "email": "morgan.lee@example.com",
+      "act_user_id": "00000000-0000-4000-8000-000000000018",
+      "territory": "southeast"
+    }
+  ],
+  "territories": {
+    "southeast": {
+      "label": "Southeast",
+      "book": "data/private/books/southeast.json",
+      "states": [
+        "GA",
+        "AL",
+        "FL",
+        "SC",
+        "NC"
+      ]
+    },
+    "south-central": {
+      "label": "South Central",
+      "book": "data/private/books/south-central.json",
+      "states": [
+        "TX",
+        "LA",
+        "OK",
+        "AR",
+        "MS"
+      ]
+    }
+  },
+  "metros": {
+    "dallas": {
+      "label": "Dallas-Fort Worth, TX",
+      "territory": "south-central",
+      "state": "TX",
+      "aliases": [
+        "dallas",
+        "dfw",
+        "fort worth"
+      ],
+      "center": [
+        32.7767,
+        -96.797
+      ],
+      "radius_miles": 50,
+      "act_group_ids": [
+        "00000000-0000-4000-8000-000000000201"
+      ],
+      "act_group_names": [
+        "SAMPLE DALLAS GROUP"
+      ]
+    },
+    "atlanta": {
+      "label": "Atlanta, GA",
+      "territory": "southeast",
+      "state": "GA",
+      "aliases": [
+        "atlanta",
+        "atl"
+      ],
+      "center": [
+        33.749,
+        -84.388
+      ],
+      "radius_miles": 45,
+      "act_group_ids": [
+        "00000000-0000-4000-8000-000000000202"
+      ],
+      "act_group_names": [
+        "SAMPLE ATLANTA GROUP"
+      ]
+    },
+    "houston": {
+      "label": "Houston, TX",
+      "territory": "south-central",
+      "state": "TX",
+      "aliases": [
+        "houston",
+        "hou"
+      ],
+      "center": [
+        29.7604,
+        -95.3698
+      ],
+      "radius_miles": 50,
+      "act_group_ids": [
+        "00000000-0000-4000-8000-000000000203"
+      ],
+      "act_group_names": [
+        "SAMPLE HOUSTON GROUP"
+      ]
+    }
+  },
+  "exclusions": {
+    "people": [
+      "PAT SAMPLE",
+      "JORDAN EXAMPLE"
+    ],
+    "companies": [
+      {
+        "pattern": "\\bSAMPLE\\s*DEPOT\\b",
+        "states": [
+          "TX"
+        ]
+      }
+    ]
+  },
+  "defaults": {
+    "field_weekdays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "stops_per_day": 5,
+    "touch_lookback_days": 120,
+    "metro_mph": 30,
+    "air_to_road_factor": 1.3,
+    "timezone": "America/Phoenix"
+  }
+}
